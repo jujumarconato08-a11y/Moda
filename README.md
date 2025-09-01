@@ -18,9 +18,8 @@
     <section class="galeria">
       <h2>Galeria de Inspiração</h2>
       <div class="imagens">
-        <img src="images/moda1.jpg" alt="Look roxo 1">
-        <img src="images/moda2.jpg" alt="Look roxo 2">
-        <img src="images/moda3.jpg" alt="Look roxo 3">
+        <img src="images/<img width="1599" height="899" alt="image" src="https://github.com/user-attachments/assets/59b5b756-555e-4232-889f-24a6195faa86" />
+
       </div>
     </section>
   </main>
